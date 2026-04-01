@@ -1,0 +1,14 @@
+<resources>
+    <string name="app_name">MenuMasterApp</string>
+
+    <string name="hint_usuario">Usuario o Correo</string>
+    <string name="hint_contrasena">Contraseña</string>
+    <string name="btn_iniciar_sesion">INICIAR SESIÓN</string>
+    <string name="desc_logo">Logo oficial de MenuMaster</string>
+
+    <string name="titulo_registro">Registro de Usuario</string>
+    <string name="hint_nombres">Nombres Completos</string>
+    <string name="hint_cedula">Número de Cédula</string>
+    <string name="hint_fecha">Fecha de Nacimiento</string>
+    <string name="btn_guardar">GUARDAR INFORMACIÓN</string>
+</resources>
